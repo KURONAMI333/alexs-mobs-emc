@@ -89,3 +89,7 @@ Vanilla anchors used:
 - `emc_lint.py`: **A = 0**, B = 3 (the three 9:1 storage blocks `banana_slug_slime_block`,
   `bison_fur_block`, `straddlite_block`, each an exact 9x multiple of its base item).
 - Dedicated Forge 1.20.1 server verification: see `_docs/VERIFY.md`.
+
+## Audit notes (2026-12-21)
+
+- `alexsmobs:lava_bottle` (`64` EMC) and `alexsmobs:stink_bottle` (`64` EMC): right-clicking lava with an empty glass bottle yields `lava_bottle` without consuming the lava source block (+63 EMC/click), comparable in rate to vanilla mooshroom stew (+64 EMC/click) and milk buckets. Accepted as documented.
