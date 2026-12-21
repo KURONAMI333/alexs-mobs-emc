@@ -1,0 +1,105 @@
+{
+  "comment": "EMC for Alex's Mobs (Forge 1.20.1, ProjectE PE1.0.1). Hand-set primitives and mob/world drops plus Capsid conversions; ProjectE derives crafted, smelted and brewed products automatically.",
+  "values": {
+    "before": {
+      "alexsmobs:acacia_blossom": 16,
+      "alexsmobs:banana_peel": 16,
+      "alexsmobs:banana_slug_slime_block": 288,
+      "alexsmobs:bear_fur": 64,
+      "alexsmobs:bison_fur_block": 144,
+      "alexsmobs:blobfish": 64,
+      "alexsmobs:caiman_egg": 32,
+      "alexsmobs:capsid": 1024,
+      "alexsmobs:cockroach_ootheca": 32,
+      "alexsmobs:crocodile_egg": 32,
+      "alexsmobs:crystalized_banana_slug_mucus": 64,
+      "alexsmobs:fish_bones": 96,
+      "alexsmobs:flying_fish": 64,
+      "alexsmobs:froststalker_horn": 128,
+      "alexsmobs:leafcutter_ant_chamber": 16,
+      "alexsmobs:leafcutter_ant_pupa": 64,
+      "alexsmobs:leafcutter_anthill": 32,
+      "alexsmobs:maggot": 16,
+      "alexsmobs:mimicream": 2048,
+      "alexsmobs:moose_antler": 128,
+      "alexsmobs:platypus_egg": 32,
+      "alexsmobs:serrated_shark_tooth": 256,
+      "alexsmobs:shark_tooth": 128,
+      "alexsmobs:straddlite_block": 4608,
+      "alexsmobs:triops_eggs": 32,
+      "alexsmobs:void_worm_eye": 8192,
+      "alexsmobs:void_worm_mandible": 8192,
+      "alexsmobs:ambergris": 512,
+      "alexsmobs:ancient_dart": 64,
+      "alexsmobs:banana": 32,
+      "alexsmobs:bear_dust": 32,
+      "alexsmobs:blood_sac": 64,
+      "alexsmobs:bone_serpent_tooth": 256,
+      "alexsmobs:cachalot_whale_tooth": 256,
+      "alexsmobs:centipede_leg": 128,
+      "alexsmobs:cockroach_wing_fragment": 16,
+      "alexsmobs:crocodile_scute": 128,
+      "alexsmobs:dropbear_claw": 256,
+      "alexsmobs:elastic_tendon": 256,
+      "alexsmobs:emu_egg": 48,
+      "alexsmobs:emu_feather": 64,
+      "alexsmobs:farseer_arm": 2048,
+      "alexsmobs:gazelle_horn": 64,
+      "alexsmobs:gongylidia": 64,
+      "alexsmobs:guster_eye": 256,
+      "alexsmobs:hemolymph_sac": 1024,
+      "alexsmobs:kangaroo_hide": 32,
+      "alexsmobs:kangaroo_meat": 64,
+      "alexsmobs:komodo_spit": 16,
+      "alexsmobs:lava_bottle": 64,
+      "alexsmobs:lobster_tail": 64,
+      "alexsmobs:lost_tentacle": 1024,
+      "alexsmobs:moose_ribs": 64,
+      "alexsmobs:mosquito_proboscis": 128,
+      "alexsmobs:mungal_spores": 32,
+      "alexsmobs:pigshoes": 512,
+      "alexsmobs:raccoon_tail": 64,
+      "alexsmobs:rainbow_jelly": 128,
+      "alexsmobs:rattlesnake_rattle": 128,
+      "alexsmobs:raw_catfish": 64,
+      "alexsmobs:roadrunner_feather": 64,
+      "alexsmobs:rocky_shell": 128,
+      "alexsmobs:shed_snake_skin": 64,
+      "alexsmobs:shrimp_fried_rice": 128,
+      "alexsmobs:skreecher_soul": 512,
+      "alexsmobs:soul_heart": 256,
+      "alexsmobs:spiked_scute": 192,
+      "alexsmobs:stink_bottle": 64,
+      "alexsmobs:tarantula_hawk_wing_fragment": 64,
+      "alexsmobs:warped_muscle": 512
+    }
+  },
+  "groups": {
+    "alexsmobs_capsid": {
+      "comment": "Alex's Mobs Capsid transformation recipes transcribed at the sum of their ingredients. music_disc_daze is omitted because #minecraft:music_discs already values all members at 2048.",
+      "conversions": [
+        {
+          "output": "alexsmobs:cosmic_cod",
+          "count": 1,
+          "ingredients": {
+            "minecraft:cod": 1
+          }
+        },
+        {
+          "output": "alexsmobs:mysterious_worm",
+          "count": 1,
+          "ingredients": {
+            "alexsmobs:mosquito_larva": 1
+          }
+        },
+        {
+          "output": "alexsmobs:shattered_dimensional_carver",
+          "count": 1,
+          "ingredients": {
+            "alexsmobs:dimensional_carver": 1
+          }
+        }
+      ]
+    }
+  }
+}

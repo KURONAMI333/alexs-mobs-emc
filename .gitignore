@@ -1,0 +1,9 @@
+build/
+.gradle/
+run/
+repo/
+*.hprof
+forge-1.20.1/build/
+__pycache__/
+*.pyc
+branding/_src/

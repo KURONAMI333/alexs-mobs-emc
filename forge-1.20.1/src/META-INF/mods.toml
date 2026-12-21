@@ -1,0 +1,42 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="alexs_mobs_emc"
+version="0.1.0"
+displayName="EMC for Alex's Mobs"
+authors="KURONAMI"
+displayURL="https://github.com/KURONAMI333/alexs-mobs-emc"
+logoFile="alexs_mobs_emc.png"
+description='''
+Adds ProjectE EMC values to Alex's Mobs materials, drops, foods and Capsid transformations. Everything crafted from them is derived by ProjectE. Requires ProjectE and Alex's Mobs.
+'''
+
+[[dependencies.alexs_mobs_emc]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.alexs_mobs_emc]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.alexs_mobs_emc]]
+    modId="projecte"
+    mandatory=true
+    versionRange="[1.0.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.alexs_mobs_emc]]
+    modId="alexsmobs"
+    mandatory=true
+    versionRange="[1.22.9,)"
+    ordering="AFTER"
+    side="BOTH"
